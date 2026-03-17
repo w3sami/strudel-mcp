@@ -1,0 +1,13 @@
+{
+  "name": "strudel-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Strudel.cc live coding environment",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
